@@ -1,11 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Document</title>
+
 </head>
+
 <body>
+    <div id="terms">
+        <p>You have 10 seconds to complete this quiz please agree to the term to start.</p>
+        <input type="checkbox"> I agree to the terms <br>
+        <button id="start-btn">Start Quiz</button>
+    </div>
+<!-- time -->
+    <p id="timeContainer">0</p>
+    <div id="quiz-section">
+<!-- 
+        quiz -->
+        <form id="quiz-form">
+            <div class="Quiz">
+                <label for="">1. Which language is used to make web pages interactive?</label><br>
+                <div class="btns">
+                    <input type="radio" name="q1" value="correct">JavaScript<br>
+                    <input type="radio" name="q1" value="wrong">Html<br>
+                    <input type="radio" name="q1" value="wrong">CSS<br>
+                </div>
+            </div>
+            <div class="Quiz">
+                <label for="">2.What does HTML stand for?</label><br>
+
+                <input type="radio" name="q2" value="wrong">Hyperlinks and Text Markup Language<br>
+                <input type="radio" name="q2" value="wrong">Home Tool Markup Language<br>
+                <input type="radio" name="q2" value="correct">HyperText Markup Language<br>
+            </div>
+            <div class="Quiz">
+                <label for="">3. Which language is used for styling web pages?</label><br>
+
+                <input type="radio" name="q3" value="wrong">JavaScript<br>
+                <input type="radio" name="q3" value="correct">CSS<br>
+                <input type="radio" name="q3" value="wrong">Html<br>
+            </div>
+            <input type="submit">
+        </form>
+        <p id="result"></p>
+    </div>
+<!-- js link -->
     <script src="js/quiz.js"></script>
 </body>
+
 </html>

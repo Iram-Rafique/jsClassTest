@@ -1,17 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <body>
+    <h1>BMR Calculator</h1>
+    <form id="bmr-calculator">
+        <label for="">Age
+            <input type="text" id="age"></label><br>
+        <label for="">weight(KG)
+            <input type="text" id="weight"></label><br>
+        <label for="">Height(cm)
+            <input type="text" id="height"></label><br>
+        <label for="">Gender(Female/Male)
+            <input type="text" id="gender"></label>
+    <button type="button" onclick="calculateBmr(event)">Calculate BMR</button>
+    <p id="result"></p>
+    </form>
+  
 
+    <script>
+        //funtion to prevant default
+         function calculateBmr(event) {
+                event.preventDefault();
 
+              const age = Number(document.getElementById('age').value)
+            //  console.log(typeof age)
+             const weight = Number(document.getElementById('weight').value)
+             const height = Number(document.getElementById('height').value)
+             const gender = document.getElementById('gender').value
+                let result = document.getElementById("result"); 
+                // male bmr
+             if (gender.toLowerCase() === 'male') {
+                    
+                         let bmr = 88.362 + (13.397 * weight) + (4.799 * height) - (5.677 * age)
+                        //  console.log(bmr)
+                           bmr = bmr.toFixed(2);
+                         result.innerText = 'Your BMR is ' + bmr
+                     }
+                    //  female bmr
+               if (gender.toLowerCase() === 'female') {
 
+                 let bmr = 447.593 + (9.247 * weight) + (3.098 * height) - (4.330 * age)
+                //  console.log(bmr)
+                  bmr = bmr.toFixed(2);
+                 result.innerText = 'Your BMR is : ' + bmr
+             }
 
+           
 
+                
+            }
+        
+    </script>
 
     <script src="js/calculator.js"></script>
 </body>
+
 </html>
